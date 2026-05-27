@@ -1,14 +1,13 @@
 # Customer_Behaviour_Analysis
 Data Analytics Project Showcasing Customer Behaviour analysis Using Python , SQL , powerBi
-Overview
 
+Overview
 This project demonstrates an end-to-end Data Analytics workflow using Python, SQL, and Power BI.
 The project includes data loading, data cleaning, exploratory data analysis (EDA), SQL querying, dashboard creation, report generation, and presentation preparation.
-
 The goal of this project is to extract meaningful insights from raw data and present them in a clear and interactive format for decision-making.
 
-Dataset
 
+Dataset
 The dataset used in this project contains structured data for analysis purposes.
 
 Dataset Features
